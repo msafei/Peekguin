@@ -1,0 +1,12 @@
+D:\Project\Code Project\DX Project\Peekguin\Peekguin\bin\Release\Peekguin.exe.config
+D:\Project\Code Project\DX Project\Peekguin\Peekguin\bin\Release\Peekguin.exe
+D:\Project\Code Project\DX Project\Peekguin\Peekguin\bin\Release\Peekguin.pdb
+D:\Project\Code Project\DX Project\Peekguin\Peekguin\obj\Release\Peekguin.csproj.AssemblyReference.cache
+D:\Project\Code Project\DX Project\Peekguin\Peekguin\obj\Release\Peekguin.Properties.Resources.resources
+D:\Project\Code Project\DX Project\Peekguin\Peekguin\obj\Release\Peekguin.csproj.GenerateResource.cache
+D:\Project\Code Project\DX Project\Peekguin\Peekguin\obj\Release\Peekguin.csproj.CoreCompileInputs.cache
+D:\Project\Code Project\DX Project\Peekguin\Peekguin\obj\Release\Peekguin.exe
+D:\Project\Code Project\DX Project\Peekguin\Peekguin\obj\Release\Peekguin.pdb
+D:\Project\Code Project\DX Project\Peekguin\Peekguin\obj\Release\Peekguin.Forms.ClientStatusForm.resources
+D:\Project\Code Project\DX Project\Peekguin\Peekguin\obj\Release\Peekguin.Forms.MainForm.resources
+D:\Project\Code Project\DX Project\Peekguin\Peekguin\obj\Release\Peekguin.exe.config

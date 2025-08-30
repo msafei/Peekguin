@@ -1,0 +1,10 @@
+D:\Project\Code Project\DX Project\Peekguin\Peekguin\bin\Debug\Peekguin.exe.config
+D:\Project\Code Project\DX Project\Peekguin\Peekguin\bin\Debug\Peekguin.exe
+D:\Project\Code Project\DX Project\Peekguin\Peekguin\bin\Debug\Peekguin.pdb
+D:\Project\Code Project\DX Project\Peekguin\Peekguin\obj\Debug\Peekguin.csproj.AssemblyReference.cache
+D:\Project\Code Project\DX Project\Peekguin\Peekguin\obj\Debug\Peekguin.Properties.Resources.resources
+D:\Project\Code Project\DX Project\Peekguin\Peekguin\obj\Debug\Peekguin.csproj.GenerateResource.cache
+D:\Project\Code Project\DX Project\Peekguin\Peekguin\obj\Debug\Peekguin.csproj.CoreCompileInputs.cache
+D:\Project\Code Project\DX Project\Peekguin\Peekguin\obj\Debug\Peekguin.exe
+D:\Project\Code Project\DX Project\Peekguin\Peekguin\obj\Debug\Peekguin.pdb
+D:\Project\Code Project\DX Project\Peekguin\Peekguin\obj\Debug\Peekguin.exe.config
